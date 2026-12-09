@@ -5,6 +5,8 @@ The following script is organized in sequential steps that load the data, perfor
 
 The figure of merit (three graphs, one for each data set) will be output in Step 11 and, in Cocalc, should appear beneath the cell in which the code was run.
 
+The scripts begins on line 10 with "Step 1" 
+
 #Step 1: Load the necessary R packages
 library(tidyverse)
 library(dplyr)
